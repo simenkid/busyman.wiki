@@ -25,7 +25,6 @@ console.log(_.isArray('hello'));    // false
 
 <a name="APIs"></a>
 ## 4. APIs
-    
 <a name="API_isNull"></a>
 ### _.isNull(value)  
 Checks if a value is null.  
