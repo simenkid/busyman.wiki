@@ -25,43 +25,7 @@ console.log(_.isArray('hello'));    // false
 
 <a name="APIs"></a>
 ## 4. APIs
-
-* Type checking
-    * [isNull](#API_isNull), [isNil](#API_isNil), [isUndefined](#API_isUndefined), [isNaN](#API_isNaN)  
-    * [isArray](#API_isArray), [isObject](#API_isObject), [isPlainObject](#API_isPlainObject), [isBuffer](#API_isBuffer)  
-    * [isBoolean](#API_isBoolean), [isNumber](#API_isNumber), [isString](#API_isString), [isInteger](#API_isInteger), [isFunction](#API_isFunction)  
-  
-* String
-    * [parseInt](#API_parseInt)  
-    * [startsWith](#API_startsWith), [endsWith](#API_endsWith)  
-    * [split](#API_split), [replace](#API_replace)  
-    * [camelCase](#API_camelCase), [toLower](#API_toLower), [toUpper](#API_toUpper), [lowerCase](#API_lowerCase), [upperCase](#API_upperCase), [lowerFirst](#API_lowerFirst), [upperFirst](#API_upperFirst)  
-  
-* Object/Collection
-    * [has](#API_has), [includes](#API_includes), [every](#API_every)  
-    * [keys](#API_keys), [values](#API_values), [size](#API_size)  
-    * [assign](#API_assign), [merge](#API_merge), [omit](#API_omit), [pick](#API_pick)  
-    * [get](#API_get), [set](#API_set), [unset](#API_unset), [find](#API_find), [filter](#API_filter)  
-    * [forOwn](#API_forOwn)  
-  
-* Array
-    * [some](#API_some)  
-    * [findIndex](#API_findIndex), [indexOf](#API_indexOf)  
-    * [concat](#API_concat), [join](#API_join)  
-    * [slice](#API_slice), [last](#API_last), [pull](#API_pull), [take](#API_take), [drop](#API_drop), [dropRight](#API_dropRight)  
-    * [forEach](#API_forEach), [map](#API_map), [reject](#API_reject), [remove](#API_remove)  
-  
-* Function
-    * [bind](#API_bind), [delay](#API_delay)  
-  
-* Utility
-    * [isEmpty](#API_isEmpty), [isEqual](#API_isEqual)  
-    * [clone](#API_clone), [cloneDeep](#API_cloneDeep)  
-    * [now](#API_now)  
-  
-<br />
-  
-*************************************************
+    
 <a name="API_isNull"></a>
 ### _.isNull(value)  
 Checks if a value is null.  
