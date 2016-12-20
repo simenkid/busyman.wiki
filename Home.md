@@ -3,14 +3,12 @@
 
 **busyman** is a lightweight and lodash-like JS utility library that provides commonly used functions for your convenience.  
   
-<br />
 
 <a name="Installation"></a>
 ## 2. Installation
 
 > $ npm install busyman --save
   
-<br />
 
 <a name="Usage"></a>
 ## 3. Usage
@@ -21,8 +19,6 @@ var _ = require('busyman');
 console.log(_.isArray('hello'));    // false
 ```
   
-<br />
-
 <a name="APIs"></a>
 ## 4. APIs
 <a name="API_isNull"></a>
