@@ -1,5 +1,3 @@
-**[[Home]]**
-  
 **Type checking**  
 - [isNull](#API_isNull)
 - [isNil](#API_isNil)
