@@ -1,8 +1,5 @@
 **[[Home]]**
-
-**APIs**
-
-* Type checking
+** Type checking **
     - [isNull](#API_isNull)
     - [isNil](#API_isNil)
     - [isUndefined](#API_isUndefined)
@@ -16,7 +13,7 @@
     - [isString](#API_isString)
     - [isInteger](#API_isInteger)
     - [isFunction](#API_isFunction)
-* String
+** String **
     - [parseInt](#API_parseInt)
     - [startsWith](#API_startsWith)
     - [endsWith](#API_endsWith)
@@ -29,7 +26,7 @@
     - [upperCase](#API_upperCase)
     - [lowerFirst](#API_lowerFirst)
     - [upperFirst](#API_upperFirst)
-* Object/Collection
+** Object/Collection **
     - [has](#API_has)
     - [includes](#API_includes)
     - [every](#API_every)
@@ -46,7 +43,7 @@
     - [find](#API_find)
     - [filter](#API_filter)
     - [forOwn](#API_forOwn)
-* Array
+** Array **
     - [some](#API_some)
     - [findIndex](#API_findIndex)
     - [indexOf](#API_indexOf)
@@ -62,10 +59,10 @@
     - [map](#API_map)
     - [reject](#API_reject)
     - [remove](#API_remove)
-* Function
+** Function **
     - [bind](#API_bind)
     - [delay](#API_delay)
-* Utility
+** Utility **
     - [isEmpty](#API_isEmpty)
     - [isEqual](#API_isEqual)
     - [clone](#API_clone)
