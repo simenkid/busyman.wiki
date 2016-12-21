@@ -70,9 +70,9 @@ _.isNil(3);         // false
 _.isNil([]);        // false
 ```
 
+<a name="API_isUndefined"></a>
 <br />
 *************************************************
-<a name="API_isUndefined"></a>
 ### _.isUndefined(value)  
 Checks if a value is undefined.  
 
@@ -94,9 +94,9 @@ _.isUndefined(aUndef);  // true
 _.isUndefined(6);       // false
 ```
 
+<a name="API_isNaN"></a>
 <br />
 *************************************************
-<a name="API_isNaN"></a>
 ### _.isNaN(value)  
 Checks if a value is NaN. This method is based on the global [isNaN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/isNaN).  
 
@@ -136,9 +136,9 @@ _.isNaN("blabla");  // true: "blabla" is converted to a number.
                     // Parsing this as a number fails and returns NaN
 ```
 
+<a name="API_isArray"></a>
 <br />
 *************************************************
-<a name="API_isArray"></a>
 ### _.isArray(value)  
 Checks if a value is an array. This method is based on [Array.isArray](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray).  
 
@@ -157,9 +157,9 @@ _.isArray([ 1 ]);       // true
 _.isArray({ x: 1 });    // false
 ```
 
+<a name="API_isObject"></a>
 <br />
 *************************************************
-<a name="API_isObject"></a>
 ### _.isObject(value)  
 Checks if a value is an object. A `null` is considered not an object. An array is considered as an object as usual.  
 
@@ -185,9 +185,9 @@ _.isObject(null);       // false
 _.isObject(8);          // false
 ```
 
+<a name="API_isPlainObject"></a>
 <br />
 *************************************************
-<a name="API_isPlainObject"></a>
 ### _.isPlainObject(value)  
 Checks if a value is a plain object. A `null` is not an plain object. An array is not an plain object. An object created from a constructo other than Object constructor is not an plain object.  
 
@@ -211,9 +211,9 @@ _.isPlainObject(8);         // false
 _.isPlainObject(new Foo()); // false
 ```
 
+<a name="API_isBuffer"></a>
 <br />
 *************************************************
-<a name="API_isBuffer"></a>
 ### _.isBuffer(value)  
 Checks if a value is a Buffer. This method is based on node.js [Buffer.isBuffer](https://nodejs.org/api/buffer.html#buffer_class_method_buffer_isbuffer_obj).  
 
@@ -232,9 +232,9 @@ _.isBuffer(new Buffer([ 1, 2, 3 ]));    // true
 _.isBuffer([ 1, 2 ]);                   // false
 ```
 
+<a name="API_isBoolean"></a>
 <br />
 *************************************************
-<a name="API_isBoolean"></a>
 ### _.isBoolean(value)  
 Checks if a value is a bool.  
 
@@ -253,9 +253,9 @@ _.isBoolean(false); // true
 _.isBoolean(18);    // false
 ```
 
+<a name="API_isNumber"></a>
 <br />
 *************************************************
-<a name="API_isNumber"></a>
 ### _.isNumber(value)  
 Checks if a value is a number.  
 
@@ -276,9 +276,9 @@ _.isNumber('hello');    // false
 
 ```
 
+<a name="API_isString"></a>
 <br />
 *************************************************
-<a name="API_isString"></a>
 ### _.isString(value)  
 Checks if a value is a string.  
 
@@ -297,9 +297,9 @@ _.isString('hello');    // true
 _.isString(6);          // false
 ```
 
+<a name="API_isInteger"></a>
 <br />
 *************************************************
-<a name="API_isInteger"></a>
 ### _.isInteger(value)  
 Checks if a value is an integer. This method is based on [Number.isInteger](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isInteger).  
 
@@ -321,9 +321,9 @@ _.isInteger('18');  // false
 _.isInteger({});    // false
 ```
 
+<a name="API_isFunction"></a>
 <br />
 *************************************************
-<a name="API_isFunction"></a>
 ### _.isFunction(value)  
 Checks if a value is a function.  
 
@@ -342,9 +342,9 @@ _.isFunction(function () {});   // true
 _.isFunction(6);                // false
 ```
 
+<a name="API_parseInt"></a>
 <br />
 *************************************************
-<a name="API_parseInt"></a>
 ### _.parseInt(string[, radix])
 
 Parses a string to an integer with the specified radix. This method is based on the global [parseInt](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseInt).  
@@ -372,9 +372,9 @@ _.parseInt({}, 16);         // NaN
 _.parseInt(true, 16);       // NaN
 ```
 
+<a name="API_startsWith"></a>
 <br />
 *************************************************
-<a name="API_startsWith"></a>
 ### _.startsWith(string, target[, position])  
 Checks if a `string` starts with the given `target` string.  
 
@@ -396,9 +396,9 @@ _.startsWith('abc', 'b');       // false
 _.startsWith('abc', 'b', 1);    // true
 ```
 
+<a name="API_endsWith"></a>
 <br />
 *************************************************
-<a name="API_endsWith"></a>
 ### _.endsWith(string, target[, position])  
 Checks if the `string` ends with the given `target` string.  
 
@@ -420,9 +420,9 @@ _.endsWith('abc', 'b');     // false
 _.endsWith('abc', 'b', 2);  // true
 ```
 
+<a name="API_split"></a>
 <br />
 *************************************************
-<a name="API_split"></a>
 ### _.split(string, separator[, limit])  
 Splits a `string`, according to the `separator`, into an array of the split strings.  
 
@@ -444,9 +444,9 @@ _.split('abcde', /[bd]/);   // [ 'a', 'c', 'e' ]
 _.split('abcde', '', 3);    // [ 'a', 'b', 'c' ]
 ```
 
+<a name="API_replace"></a>
 <br />
 *************************************************
-<a name="API_replace"></a>
 ### _.replace(string, pattern, replacement)  
 Replaces matches for `pattern` in `string` with `replacement`.  
 
@@ -468,9 +468,9 @@ _.replace('abcde', 'cde', '123');   // 'ab123'
 _.replace('abcde', /[bd]/g, '-');   // 'a-c-e'
 ```
 
+<a name="API_camelCase"></a>
 <br />
 *************************************************
-<a name="API_camelCase"></a>
 ### _.camelCase(string)  
 Converts a `string` into [camel case](https://en.wikipedia.org/wiki/CamelCase).  
 
@@ -490,9 +490,9 @@ _.camelCase('HELLO-WORLD'); // 'helloWorld'
 _.camelCase('__FOO_BAR__'); // 'fooBar'
 ```
 
+<a name="API_toLower"></a>
 <br />
 *************************************************
-<a name="API_toLower"></a>
 ### _.toLower(string)  
 Converts a `string` into lower case.  
 
@@ -512,9 +512,9 @@ _.toLower('24_HOUR');       // '24_hour'
 _.toLower('--FOO-BAR--');   // '--foo-bar--'
 ```
 
+<a name="API_toUpper"></a>
 <br />
 *************************************************
-<a name="API_toUpper"></a>
 ### _.toUpper(string)  
 Converts a `string` into upper case.  
 
@@ -534,9 +534,9 @@ _.toUpper('24_hour');       // '24_HOUR'
 _.toUpper('--foo-bar--');   // '--FOO-BAR--'
 ```
 
+<a name="API_lowerCase"></a>
 <br />
 *************************************************
-<a name="API_lowerCase"></a>
 ### _.lowerCase(string)  
 Converts a `string`, as space separated words, to lower case.  
 
@@ -555,9 +555,9 @@ _.lowerCase('HELLO');       // 'hello'
 _.lowerCase('HELLO-WORLD'); // 'hello world'
 ```
 
+<a name="API_upperCase"></a>
 <br />
 *************************************************
-<a name="API_upperCase"></a>
 ### _.upperCase(string)  
 Converts a `string`, as space separated words, to upper case.  
 
@@ -576,9 +576,9 @@ _.upperCase('hello');           // 'HELLO'
 _.upperCase('hello-world');     // 'HELLO WORLD'
 ```
 
+<a name="API_lowerFirst"></a>
 <br />
 *************************************************
-<a name="API_lowerFirst"></a>
 ### _.lowerFirst(string)  
 Converts the first character of a `string` to lower case.  
 
@@ -597,9 +597,9 @@ _.lowerFirst('HELLO');          // 'hELLO'
 _.lowerFirst('HELLO-WORLD');    // 'hELLO-WORLD'
 ```
 
+<a name="API_upperFirst"></a>
 <br />
 *************************************************
-<a name="API_upperFirst"></a>
 ### _.upperFirst(string)  
 Converts the first character of a `string` to upper case.  
 
@@ -618,9 +618,9 @@ _.upperFirst('hello');          // 'Hello'
 _.upperFirst('hello-world');    // 'Hello-world'
 ```
 
+<a name="API_has"></a>
 <br />
 *************************************************
-<a name="API_has"></a>
 ###_.has(object, path)  
 Checks if the `path` is the direct property in the `object`.  
 
@@ -647,9 +647,9 @@ _.has(object, ['x', 'y', '0', 'z']);    // true
 _.has(object, 'x.y.z');                 // 'false
 ```
 
+<a name="API_includes"></a>
 <br />
 *************************************************
-<a name="API_includes"></a>
 ###_.includes(collection, value)
 Checks if the `value` is in `collection`.  
 
@@ -679,9 +679,9 @@ _.includes(str, 'eb');       // true
 _.includes(str, 'ese');      // false
 ```
 
+<a name="API_every"></a>
 <br />
 *************************************************
-<a name="API_every"></a>
 ###_.every(collection, predicate)
 Checks if every value in the collection pass the `predicate` test.  
 
@@ -714,9 +714,9 @@ _.every(arr, function (v) {
 _.every(arr, _.isNumber);   // true
 ```
 
+<a name="API_keys"></a>
 <br />
 *************************************************
-<a name="API_keys"></a>
 ###_.keys(object)  
 Creates an array contains all own enumerable property names of a given `object`. This method is based on [Object.keys](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/keys).  
 
@@ -745,9 +745,9 @@ _.keys([ 1, 2, 3, 4, 5 ]);
 // [ '0', '1', '2', '3', '4' ]
 ```
 
+<a name="API_values"></a>
 <br />
 *************************************************
-<a name="API_values"></a>
 ###_.values(object)  
 Creates an array contains all own enumerable property values of a given `object`.  
 
@@ -779,9 +779,9 @@ _.values('hey');
 // [ 'h', 'e', 'y' ]
 ```
 
+<a name="API_size"></a>
 <br />
 *************************************************
-<a name="API_size"></a>
 ###_.size(collection)
 Obtains size of the `collection`.  
 
@@ -805,9 +805,9 @@ _.size(arr);   // 3
 _.size(str);   // 7
 ```
 
+<a name="API_assign"></a>
 <br />
 *************************************************
-<a name="API_assign"></a>
 ###_.assign(object[, sources1[, sources2[, ...[, sourcesN]]]])  
 Copy the values of all enumerable own properties from one or more source objects to a destination object. It will return the destination object. Source objects in the arguments are applied from left to right. This method is based on [Object.assign](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign).  
 
@@ -840,9 +840,9 @@ result = _.assign({ a: 0 }, new A(), new B());
 // { a: 0, b: 1, d: 3 }
 ```
 
+<a name="API_merge"></a>
 <br />
 *************************************************
-<a name="API_merge"></a>
 ###_.merge(object[, sources1[, sources2[, ...[, sourcesN]]]])
 Merges all source objects into the destination object.  
 
@@ -869,9 +869,9 @@ _.merge(originObj, sourceObj1);
 // [ { user: 'arya', age: 19 }, { user: 'robb', age: 25 } ]
 ```
 
+<a name="API_omit"></a>
 <br />
 *************************************************
-<a name="API_omit"></a>
 ###_.omit(object, props)
 Create an object with properties that are not omitted in `object`.  
 
@@ -897,9 +897,9 @@ _.omit(object, 'x');        // { y: '1', z: 2 }
 _.omit(object, ['y', 'z']); // { x: 0 }
 ```
 
+<a name="API_pick"></a>
 <br />
 *************************************************
-<a name="API_pick"></a>
 ###_.pick(object, props)
 Create an object with properties that are picked from the `object`.  
 
@@ -925,9 +925,9 @@ _.pick(object, 'x');            // { x: 0 }
 _.pick(object, [ 'y', 'z' ]);   // { y: '1', z: 2 }
 ```
 
+<a name="API_get"></a>
 <br />
 *************************************************
-<a name="API_get"></a>
 ###_.get(object, path[, defaultValue])  
 Gets the value at the specified `path` from an `object`.  
 
@@ -955,9 +955,9 @@ _.get(object, ['x', 'y', '0', 'z']);    // 5
 _.get(object, 'x.y.z', 'foo');          // returns default value 'foo' when target not found
 ```
 
+<a name="API_set"></a>
 <br />
 *************************************************
-<a name="API_set"></a>
 ###_.set(object, path, value)
 Set property to the new `value` at the given `path`.  
 
@@ -988,9 +988,9 @@ _.set(object, 'x.y[0].z'), 'hello');
 // }
 ```
 
+<a name="API_unset"></a>
 <br />
 *************************************************
-<a name="API_unset"></a>
 ###_.unset(object, path)
 Delete property from the `object` at the given `path`.  
 
@@ -1021,9 +1021,9 @@ console.log(object);
 // }
 ```
 
+<a name="API_find"></a>
 <br />
 *************************************************
-<a name="API_find"></a>
 ###_.find(collection, predicate)
 Iterates over elements in `collection`. This method returns the first element of `predicate` returns truthy for.  
 
@@ -1056,9 +1056,9 @@ result = _.find(users, function (user) {
 console.log(result);    // { 'user': 'robb', 'age': 25, 'active': false }
 ```
 
+<a name="API_filter"></a>
 <br />
 *************************************************
-<a name="API_filter"></a>
 ###_.filter(collection, predicate)
 Iterates over elements in `collection`. The method returns an array which contains all elements of `predicate` returns truthy for.  
 
@@ -1095,9 +1095,9 @@ console.log(result);
 // ]
 ```
 
+<a name="API_forOwn"></a>
 <br />
 *************************************************
-<a name="API_forOwn"></a>
 ###_.forOwn(object, iteratee)  
 Interates all own enumerable properties of the `object`, and invokes `iteratee` with each property. Iteratee function may exit iteration early by explicitly returning false.  
 
@@ -1139,9 +1139,9 @@ console.log(vals);
 
 ```
 
+<a name="API_some"></a>
 <br />
 *************************************************
-<a name="API_some"></a>
 ### _.some(collection, predicate)  
 Checks if predicate returns truthy for any element of collection. Iteration is stopped once predicate returns truthy.  
 
@@ -1169,9 +1169,9 @@ _.some([ 1, 3, 5 ], function (val) {
 }); // false
 ```
 
+<a name="API_findIndex"></a>
 <br />
 *************************************************
-<a name="API_findIndex"></a>
 ### _.findIndex(array, predicate[, thisArg])  
 This method returns the index of the first element that makes `predicate` return truthy. This method is based on [Array.prototype.findIndex](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/findIndex).  
 
@@ -1202,9 +1202,9 @@ _.findIndex(array, function (value, index, array) {
 }); // -1
 ```
 
+<a name="API_indexOf"></a>
 <br />
 *************************************************
-<a name="API_indexOf"></a>
 ### _.indexOf(array, value[, fromIndex])  
 Gets the index at which a given `value` been firstly found in the `array`. This method is based on [Array.prototype.find](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find).  
 
@@ -1227,9 +1227,9 @@ _.indexOf(array, 3);    // 2
 _.indexOf(array, 3, 2); // 5
 ```
 
+<a name="API_concat"></a>
 <br />
 *************************************************
-<a name="API_concat"></a>
 ### _.concat(array, value1[, value2[, ...[, valueN]]])  
 Creates a new array concatenating `array` with any additional arrays and/or values. This method is based on [Array.prototype.concat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/concat).  
 
@@ -1252,9 +1252,9 @@ console.log(other);     // [ 1, 2, 3, [ 4 ] ]
 console.log(array);     // [ 1 ]
 ```
 
+<a name="API_join"></a>
 <br />
 *************************************************
-<a name="API_join"></a>
 ### _.join(array[, separator])  
 Converts all elements in array into a string separated by `separator`. This method is based on [Array.prototype.join](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join).  
 
@@ -1274,9 +1274,9 @@ _.join([ 'a', 'b', 'c' ]));       // 'a,b,c'
 _.join([ 'a', 'b', 'c' ], '-'));  // 'a-b-c'
 ```
 
+<a name="API_slice"></a>
 <br />
 *************************************************
-<a name="API_slice"></a>
 ### _.slice(array[, start[, end]])  
 Creates a slice of shallow copied array from parts of the given `array`. This method is based on [Array.prototype.slice](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/slice).  
 
@@ -1299,9 +1299,9 @@ _.slice(array, 1);      // [ 2, 3 ]
 _.slice(array, 1, 2);   // [ 2 ]
 ```
 
+<a name="API_last"></a>
 <br />
 *************************************************
-<a name="API_last"></a>
 ### _.last(array)  
 Gets the last element of array.  
 
@@ -1319,9 +1319,9 @@ Gets the last element of array.
 _.last([ 'a', 'b', 'c' ]);    // 'c'
 ```
 
+<a name="API_pull"></a>
 <br />
 *************************************************
-<a name="API_pull"></a>
 ### _.pull(array, value1[, value2[, ...[, valueN]]])  
 Removes all given `values` from `array`.  
 
@@ -1342,9 +1342,9 @@ var array = [ 'a', 'b', 'c', 'a', 'b' ];
 _.pull(array, 'a', 'c');    // [ 'b', 'b' ]
 ```
 
+<a name="API_take"></a>
 <br />
 *************************************************
-<a name="API_take"></a>
 ### _.take(array)  
 Creates a slice of `array` with `n` elements taken from the beginning.  
 
@@ -1365,9 +1365,9 @@ var array = [ 1, 2, 3 ];
 _.take(array, 2);   // [ 1, 2 ]
 ```
 
+<a name="API_drop"></a>
 <br />
 *************************************************
-<a name="API_drop"></a>
 ### _.drop(array, n)  
 Creates a slice of `array` with `n` elements dropped from the beginning.  
 
@@ -1390,9 +1390,9 @@ _.drop(array, 3);   // [ 4, 5, 6 ]
 _.drop(array, 6);   // []
 ```
 
+<a name="API_dropRight"></a>
 <br />
 *************************************************
-<a name="API_dropRight"></a>
 ### _.dropRight(array, n)  
 Creates a slice of `array` with `n` elements dropped from the end.  
 
@@ -1415,9 +1415,9 @@ _.dropRight(array, 3);   // [ 1, 2, 3 ]
 _.dropRight(array, 6);   // []
 ```
 
+<a name="API_forEach"></a>
 <br />
 *************************************************
-<a name="API_forEach"></a>
 ###_.forEach(collection, iteratee)
 Iterates over each element of collection, and invokes `iteratee` with each element. Iteratee function may exit iteration early by explicitly returning false.  
 
@@ -1460,9 +1460,9 @@ console.log(vals2); // [ 'x', 'y', 3, '0' ]
 console.log(keys2); // [ '0', '1', '2', '3' ]
 ```
 
+<a name="API_map"></a>
 <br />
 *************************************************
-<a name="API_map"></a>
 ### _.map(array, iteratee)  
 Creates an array of values with each element returned from `iteratee`.  
 
@@ -1490,9 +1490,9 @@ _.map(array, function (val) {
 });  // [ 2, 4, 6 ]
 ```
 
+<a name="API_reject"></a>
 <br />
 *************************************************
-<a name="API_reject"></a>
 ### _.reject(collection, predicate)  
 Returns the elements of `collection` that `predicate` does not return truthy for.
 
@@ -1516,9 +1516,9 @@ _.reject([ 1, 2, 3, 4 ], function (val) {
 });  // [ 1, 3 ]
 ```
 
+<a name="API_remove"></a>
 <br />
 *************************************************
-<a name="API_remove"></a>
 ### _.remove(array, predicate)  
 Removes all elements from `array` that predicate returns truthy for and returns an array of the removed elements.  
 
@@ -1549,9 +1549,9 @@ _.remove(array, 3); // [ 3 ]
 console.log(array); // [ 1 ]
 ```
 
+<a name="API_bind"></a>
 <br />
 *************************************************
-<a name="API_bind"></a>
 ### _.bind(func, thisArg[, partial1[, partial2[, ... [, partialN]]]])  
 Creates a function that invokes `func` with the `this` binding of `thisArg` and `partialN` prepended to the arguments it receives.  
 
@@ -1582,9 +1582,9 @@ var bound = _.bind(greet, person, 'Hello');
 bound('!'); // 'Hello Peter!'
 ```
 
+<a name="API_delay"></a>
 <br />
 *************************************************
-<a name="API_delay"></a>
 ### _.delay(func, wait, [, arg1[, arg2[, ...[, argN]]]])  
 Invokes `func` after `wait` milliseconds. Any additional arguments are provided to `func` when it is invoked.  
 
@@ -1608,9 +1608,9 @@ _.delay(function(text) {
 // Logs 'Hello' after one second.
 ```
 
+<a name="API_isEmpty"></a>
 <br />
 *************************************************
-<a name="API_isEmpty"></a>
 ### _.isEmpty(value)
 
 Check if the vlaue is an empty object. An object is empty if it has no own enumerable properties.  
@@ -1652,9 +1652,9 @@ _.isEmpty([ 2 ]);               // false
 _.isEmpty('hello');             // false
 ```
 
+<a name="API_isEqual"></a>
 <br />
 *************************************************
-<a name="API_isEqual"></a>
 ### _.isEqual(value, other)
 
 Check if the tow given values are deeply equal to each other.  
@@ -1698,9 +1698,9 @@ _.isEqual(obj1, obj2 );     // true
 console.log(obj1 === obj2); // false
 ```
 
+<a name="API_clone"></a>
 <br />
 *************************************************
-<a name="API_clone"></a>
 ### _.clone(value)
 Creates a shallow copy of the value.  
 
@@ -1722,9 +1722,9 @@ var shallow = _.clone(objects);
 console.log(shallow[0] === objects[0]); // true
 ```
 
+<a name="API_cloneDeep"></a>
 <br />
 *************************************************
-<a name="API_cloneDeep"></a>
 ### _.cloneDeep(value)
 Creates a deep clone of the value.  
 
@@ -1746,9 +1746,9 @@ var deep = _.clone(objects);
 console.log(deep[0] === objects[0]); // false
 ```
 
+<a name="API_now"></a>
 <br />
 *************************************************
-<a name="API_now"></a>
 ### _.now()
 
 This method is based on [Date.now](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/now). It returns the numeric value corresponding to the current time - the number of milliseconds elapsed since 1 January 1970 00:00:00 UTC.  
