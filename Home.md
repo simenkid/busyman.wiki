@@ -45,9 +45,9 @@ _.isNull(aUndef);   // false
 _.isNull(3);        // false
 ```
 
-*************************************************
 <a name="API_isNil"></a>
 <br />
+*************************************************
 ### _.isNil(value)  
 Checks if a value is null or undefined.  
 
