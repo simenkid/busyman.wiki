@@ -22,6 +22,7 @@ console.log(_.isArray('hello'));    // false
 <br />
 <a name="APIs"></a>
 ## 4. APIs
+  
 <a name="API_isNull"></a>
 ### _.isNull(value)  
 Checks if a value is null.  
@@ -44,9 +45,9 @@ _.isNull(aUndef);   // false
 _.isNull(3);        // false
 ```
 
-<br />
 *************************************************
 <a name="API_isNil"></a>
+<br />
 ### _.isNil(value)  
 Checks if a value is null or undefined.  
 
