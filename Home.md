@@ -3,13 +3,13 @@
 
 **busyman** is a lightweight and lodash-like JS utility library that provides commonly used functions for your convenience.  
   
-
+<br />
 <a name="Installation"></a>
 ## 2. Installation
 
 > $ npm install busyman --save
   
-
+<br />
 <a name="Usage"></a>
 ## 3. Usage
 
@@ -18,7 +18,8 @@ var _ = require('busyman');
 
 console.log(_.isArray('hello'));    // false
 ```
-  
+
+<br />
 <a name="APIs"></a>
 ## 4. APIs
 <a name="API_isNull"></a>
@@ -43,6 +44,7 @@ _.isNull(aUndef);   // false
 _.isNull(3);        // false
 ```
 
+<br />
 *************************************************
 <a name="API_isNil"></a>
 ### _.isNil(value)  
@@ -67,6 +69,7 @@ _.isNil(3);         // false
 _.isNil([]);        // false
 ```
 
+<br />
 *************************************************
 <a name="API_isUndefined"></a>
 ### _.isUndefined(value)  
@@ -90,6 +93,7 @@ _.isUndefined(aUndef);  // true
 _.isUndefined(6);       // false
 ```
 
+<br />
 *************************************************
 <a name="API_isNaN"></a>
 ### _.isNaN(value)  
@@ -131,6 +135,7 @@ _.isNaN("blabla");  // true: "blabla" is converted to a number.
                     // Parsing this as a number fails and returns NaN
 ```
 
+<br />
 *************************************************
 <a name="API_isArray"></a>
 ### _.isArray(value)  
@@ -151,6 +156,7 @@ _.isArray([ 1 ]);       // true
 _.isArray({ x: 1 });    // false
 ```
 
+<br />
 *************************************************
 <a name="API_isObject"></a>
 ### _.isObject(value)  
@@ -178,6 +184,7 @@ _.isObject(null);       // false
 _.isObject(8);          // false
 ```
 
+<br />
 *************************************************
 <a name="API_isPlainObject"></a>
 ### _.isPlainObject(value)  
@@ -203,6 +210,7 @@ _.isPlainObject(8);         // false
 _.isPlainObject(new Foo()); // false
 ```
 
+<br />
 *************************************************
 <a name="API_isBuffer"></a>
 ### _.isBuffer(value)  
@@ -223,6 +231,7 @@ _.isBuffer(new Buffer([ 1, 2, 3 ]));    // true
 _.isBuffer([ 1, 2 ]);                   // false
 ```
 
+<br />
 *************************************************
 <a name="API_isBoolean"></a>
 ### _.isBoolean(value)  
@@ -243,6 +252,7 @@ _.isBoolean(false); // true
 _.isBoolean(18);    // false
 ```
 
+<br />
 *************************************************
 <a name="API_isNumber"></a>
 ### _.isNumber(value)  
@@ -265,6 +275,7 @@ _.isNumber('hello');    // false
 
 ```
 
+<br />
 *************************************************
 <a name="API_isString"></a>
 ### _.isString(value)  
@@ -285,6 +296,7 @@ _.isString('hello');    // true
 _.isString(6);          // false
 ```
 
+<br />
 *************************************************
 <a name="API_isInteger"></a>
 ### _.isInteger(value)  
@@ -308,6 +320,7 @@ _.isInteger('18');  // false
 _.isInteger({});    // false
 ```
 
+<br />
 *************************************************
 <a name="API_isFunction"></a>
 ### _.isFunction(value)  
@@ -328,6 +341,7 @@ _.isFunction(function () {});   // true
 _.isFunction(6);                // false
 ```
 
+<br />
 *************************************************
 <a name="API_parseInt"></a>
 ### _.parseInt(string[, radix])
@@ -354,9 +368,10 @@ _.parseInt("hello", 16);    // NaN
 _.parseInt("546", 2);       // NaN
 _.parseInt([], 16);         // NaN
 _.parseInt({}, 16);         // NaN
-_.parseInt(true, 16);        // NaN
+_.parseInt(true, 16);       // NaN
 ```
 
+<br />
 *************************************************
 <a name="API_startsWith"></a>
 ### _.startsWith(string, target[, position])  
@@ -380,6 +395,7 @@ _.startsWith('abc', 'b');       // false
 _.startsWith('abc', 'b', 1);    // true
 ```
 
+<br />
 *************************************************
 <a name="API_endsWith"></a>
 ### _.endsWith(string, target[, position])  
@@ -403,6 +419,7 @@ _.endsWith('abc', 'b');     // false
 _.endsWith('abc', 'b', 2);  // true
 ```
 
+<br />
 *************************************************
 <a name="API_split"></a>
 ### _.split(string, separator[, limit])  
@@ -426,6 +443,7 @@ _.split('abcde', /[bd]/);   // [ 'a', 'c', 'e' ]
 _.split('abcde', '', 3);    // [ 'a', 'b', 'c' ]
 ```
 
+<br />
 *************************************************
 <a name="API_replace"></a>
 ### _.replace(string, pattern, replacement)  
@@ -449,6 +467,7 @@ _.replace('abcde', 'cde', '123');   // 'ab123'
 _.replace('abcde', /[bd]/g, '-');   // 'a-c-e'
 ```
 
+<br />
 *************************************************
 <a name="API_camelCase"></a>
 ### _.camelCase(string)  
@@ -470,6 +489,7 @@ _.camelCase('HELLO-WORLD'); // 'helloWorld'
 _.camelCase('__FOO_BAR__'); // 'fooBar'
 ```
 
+<br />
 *************************************************
 <a name="API_toLower"></a>
 ### _.toLower(string)  
@@ -491,6 +511,7 @@ _.toLower('24_HOUR');       // '24_hour'
 _.toLower('--FOO-BAR--');   // '--foo-bar--'
 ```
 
+<br />
 *************************************************
 <a name="API_toUpper"></a>
 ### _.toUpper(string)  
@@ -512,6 +533,7 @@ _.toUpper('24_hour');       // '24_HOUR'
 _.toUpper('--foo-bar--');   // '--FOO-BAR--'
 ```
 
+<br />
 *************************************************
 <a name="API_lowerCase"></a>
 ### _.lowerCase(string)  
@@ -532,6 +554,7 @@ _.lowerCase('HELLO');       // 'hello'
 _.lowerCase('HELLO-WORLD'); // 'hello world'
 ```
 
+<br />
 *************************************************
 <a name="API_upperCase"></a>
 ### _.upperCase(string)  
@@ -552,6 +575,7 @@ _.upperCase('hello');           // 'HELLO'
 _.upperCase('hello-world');     // 'HELLO WORLD'
 ```
 
+<br />
 *************************************************
 <a name="API_lowerFirst"></a>
 ### _.lowerFirst(string)  
@@ -572,6 +596,7 @@ _.lowerFirst('HELLO');          // 'hELLO'
 _.lowerFirst('HELLO-WORLD');    // 'hELLO-WORLD'
 ```
 
+<br />
 *************************************************
 <a name="API_upperFirst"></a>
 ### _.upperFirst(string)  
@@ -592,6 +617,7 @@ _.upperFirst('hello');          // 'Hello'
 _.upperFirst('hello-world');    // 'Hello-world'
 ```
 
+<br />
 *************************************************
 <a name="API_has"></a>
 ###_.has(object, path)  
@@ -620,6 +646,7 @@ _.has(object, ['x', 'y', '0', 'z']);    // true
 _.has(object, 'x.y.z');                 // 'false
 ```
 
+<br />
 *************************************************
 <a name="API_includes"></a>
 ###_.includes(collection, value)
@@ -651,6 +678,7 @@ _.includes(str, 'eb');       // true
 _.includes(str, 'ese');      // false
 ```
 
+<br />
 *************************************************
 <a name="API_every"></a>
 ###_.every(collection, predicate)
@@ -685,6 +713,7 @@ _.every(arr, function (v) {
 _.every(arr, _.isNumber);   // true
 ```
 
+<br />
 *************************************************
 <a name="API_keys"></a>
 ###_.keys(object)  
@@ -715,6 +744,7 @@ _.keys([ 1, 2, 3, 4, 5 ]);
 // [ '0', '1', '2', '3', '4' ]
 ```
 
+<br />
 *************************************************
 <a name="API_values"></a>
 ###_.values(object)  
@@ -748,6 +778,7 @@ _.values('hey');
 // [ 'h', 'e', 'y' ]
 ```
 
+<br />
 *************************************************
 <a name="API_size"></a>
 ###_.size(collection)
@@ -773,6 +804,7 @@ _.size(arr);   // 3
 _.size(str);   // 7
 ```
 
+<br />
 *************************************************
 <a name="API_assign"></a>
 ###_.assign(object[, sources1[, sources2[, ...[, sourcesN]]]])  
@@ -807,6 +839,7 @@ result = _.assign({ a: 0 }, new A(), new B());
 // { a: 0, b: 1, d: 3 }
 ```
 
+<br />
 *************************************************
 <a name="API_merge"></a>
 ###_.merge(object[, sources1[, sources2[, ...[, sourcesN]]]])
@@ -835,6 +868,7 @@ _.merge(originObj, sourceObj1);
 // [ { user: 'arya', age: 19 }, { user: 'robb', age: 25 } ]
 ```
 
+<br />
 *************************************************
 <a name="API_omit"></a>
 ###_.omit(object, props)
@@ -862,6 +896,7 @@ _.omit(object, 'x');        // { y: '1', z: 2 }
 _.omit(object, ['y', 'z']); // { x: 0 }
 ```
 
+<br />
 *************************************************
 <a name="API_pick"></a>
 ###_.pick(object, props)
@@ -889,6 +924,7 @@ _.pick(object, 'x');            // { x: 0 }
 _.pick(object, [ 'y', 'z' ]);   // { y: '1', z: 2 }
 ```
 
+<br />
 *************************************************
 <a name="API_get"></a>
 ###_.get(object, path[, defaultValue])  
@@ -918,6 +954,7 @@ _.get(object, ['x', 'y', '0', 'z']);    // 5
 _.get(object, 'x.y.z', 'foo');          // returns default value 'foo' when target not found
 ```
 
+<br />
 *************************************************
 <a name="API_set"></a>
 ###_.set(object, path, value)
@@ -950,6 +987,7 @@ _.set(object, 'x.y[0].z'), 'hello');
 // }
 ```
 
+<br />
 *************************************************
 <a name="API_unset"></a>
 ###_.unset(object, path)
@@ -982,6 +1020,7 @@ console.log(object);
 // }
 ```
 
+<br />
 *************************************************
 <a name="API_find"></a>
 ###_.find(collection, predicate)
@@ -1016,6 +1055,7 @@ result = _.find(users, function (user) {
 console.log(result);    // { 'user': 'robb', 'age': 25, 'active': false }
 ```
 
+<br />
 *************************************************
 <a name="API_filter"></a>
 ###_.filter(collection, predicate)
@@ -1054,6 +1094,7 @@ console.log(result);
 // ]
 ```
 
+<br />
 *************************************************
 <a name="API_forOwn"></a>
 ###_.forOwn(object, iteratee)  
