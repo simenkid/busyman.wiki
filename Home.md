@@ -1138,6 +1138,7 @@ console.log(vals);
 
 ```
 
+<br />
 *************************************************
 <a name="API_some"></a>
 ### _.some(collection, predicate)  
@@ -1167,6 +1168,7 @@ _.some([ 1, 3, 5 ], function (val) {
 }); // false
 ```
 
+<br />
 *************************************************
 <a name="API_findIndex"></a>
 ### _.findIndex(array, predicate[, thisArg])  
@@ -1199,6 +1201,7 @@ _.findIndex(array, function (value, index, array) {
 }); // -1
 ```
 
+<br />
 *************************************************
 <a name="API_indexOf"></a>
 ### _.indexOf(array, value[, fromIndex])  
@@ -1223,6 +1226,7 @@ _.indexOf(array, 3);    // 2
 _.indexOf(array, 3, 2); // 5
 ```
 
+<br />
 *************************************************
 <a name="API_concat"></a>
 ### _.concat(array, value1[, value2[, ...[, valueN]]])  
@@ -1247,6 +1251,7 @@ console.log(other);     // [ 1, 2, 3, [ 4 ] ]
 console.log(array);     // [ 1 ]
 ```
 
+<br />
 *************************************************
 <a name="API_join"></a>
 ### _.join(array[, separator])  
@@ -1268,6 +1273,7 @@ _.join([ 'a', 'b', 'c' ]));       // 'a,b,c'
 _.join([ 'a', 'b', 'c' ], '-'));  // 'a-b-c'
 ```
 
+<br />
 *************************************************
 <a name="API_slice"></a>
 ### _.slice(array[, start[, end]])  
@@ -1292,6 +1298,7 @@ _.slice(array, 1);      // [ 2, 3 ]
 _.slice(array, 1, 2);   // [ 2 ]
 ```
 
+<br />
 *************************************************
 <a name="API_last"></a>
 ### _.last(array)  
@@ -1311,6 +1318,7 @@ Gets the last element of array.
 _.last([ 'a', 'b', 'c' ]);    // 'c'
 ```
 
+<br />
 *************************************************
 <a name="API_pull"></a>
 ### _.pull(array, value1[, value2[, ...[, valueN]]])  
@@ -1333,6 +1341,7 @@ var array = [ 'a', 'b', 'c', 'a', 'b' ];
 _.pull(array, 'a', 'c');    // [ 'b', 'b' ]
 ```
 
+<br />
 *************************************************
 <a name="API_take"></a>
 ### _.take(array)  
@@ -1355,6 +1364,7 @@ var array = [ 1, 2, 3 ];
 _.take(array, 2);   // [ 1, 2 ]
 ```
 
+<br />
 *************************************************
 <a name="API_drop"></a>
 ### _.drop(array, n)  
@@ -1379,6 +1389,7 @@ _.drop(array, 3);   // [ 4, 5, 6 ]
 _.drop(array, 6);   // []
 ```
 
+<br />
 *************************************************
 <a name="API_dropRight"></a>
 ### _.dropRight(array, n)  
@@ -1403,6 +1414,7 @@ _.dropRight(array, 3);   // [ 1, 2, 3 ]
 _.dropRight(array, 6);   // []
 ```
 
+<br />
 *************************************************
 <a name="API_forEach"></a>
 ###_.forEach(collection, iteratee)
@@ -1447,6 +1459,7 @@ console.log(vals2); // [ 'x', 'y', 3, '0' ]
 console.log(keys2); // [ '0', '1', '2', '3' ]
 ```
 
+<br />
 *************************************************
 <a name="API_map"></a>
 ### _.map(array, iteratee)  
@@ -1476,6 +1489,7 @@ _.map(array, function (val) {
 });  // [ 2, 4, 6 ]
 ```
 
+<br />
 *************************************************
 <a name="API_reject"></a>
 ### _.reject(collection, predicate)  
@@ -1501,6 +1515,7 @@ _.reject([ 1, 2, 3, 4 ], function (val) {
 });  // [ 1, 3 ]
 ```
 
+<br />
 *************************************************
 <a name="API_remove"></a>
 ### _.remove(array, predicate)  
@@ -1533,6 +1548,7 @@ _.remove(array, 3); // [ 3 ]
 console.log(array); // [ 1 ]
 ```
 
+<br />
 *************************************************
 <a name="API_bind"></a>
 ### _.bind(func, thisArg[, partial1[, partial2[, ... [, partialN]]]])  
@@ -1565,6 +1581,7 @@ var bound = _.bind(greet, person, 'Hello');
 bound('!'); // 'Hello Peter!'
 ```
 
+<br />
 *************************************************
 <a name="API_delay"></a>
 ### _.delay(func, wait, [, arg1[, arg2[, ...[, argN]]]])  
@@ -1590,6 +1607,7 @@ _.delay(function(text) {
 // Logs 'Hello' after one second.
 ```
 
+<br />
 *************************************************
 <a name="API_isEmpty"></a>
 ### _.isEmpty(value)
@@ -1633,6 +1651,7 @@ _.isEmpty([ 2 ]);               // false
 _.isEmpty('hello');             // false
 ```
 
+<br />
 *************************************************
 <a name="API_isEqual"></a>
 ### _.isEqual(value, other)
@@ -1678,6 +1697,7 @@ _.isEqual(obj1, obj2 );     // true
 console.log(obj1 === obj2); // false
 ```
 
+<br />
 *************************************************
 <a name="API_clone"></a>
 ### _.clone(value)
@@ -1701,6 +1721,7 @@ var shallow = _.clone(objects);
 console.log(shallow[0] === objects[0]); // true
 ```
 
+<br />
 *************************************************
 <a name="API_cloneDeep"></a>
 ### _.cloneDeep(value)
@@ -1724,6 +1745,7 @@ var deep = _.clone(objects);
 console.log(deep[0] === objects[0]); // false
 ```
 
+<br />
 *************************************************
 <a name="API_now"></a>
 ### _.now()
@@ -1743,5 +1765,3 @@ This method is based on [Date.now](https://developer.mozilla.org/en-US/docs/Web/
 ```js
 _.now();    // 1466047513349
 ```
-
-*************************************************
