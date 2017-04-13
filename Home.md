@@ -5,12 +5,14 @@
   
 <br />
 <a name="Installation"></a>
+
 ## 2. Installation
 
 > $ npm install busyman --save
   
 <br />
 <a name="Usage"></a>
+
 ## 3. Usage
 
 ```js
@@ -21,6 +23,7 @@ console.log(_.isArray('hello'));    // false
 
 <br />
 <a name="APIs"></a>
+
 ## 4. APIs
   
 <a name="API_isNull"></a>
@@ -621,7 +624,7 @@ _.upperFirst('hello-world');    // 'Hello-world'
 <a name="API_has"></a>
 <br />
 *************************************************
-###_.has(object, path)  
+### _.has(object, path)  
 Checks if the `path` is the direct property in the `object`.  
 
 **Arguments:**
@@ -650,7 +653,7 @@ _.has(object, 'x.y.z');                 // 'false
 <a name="API_includes"></a>
 <br />
 *************************************************
-###_.includes(collection, value)
+### _.includes(collection, value)
 Checks if the `value` is in `collection`.  
 
 **Arguments:**
@@ -682,7 +685,7 @@ _.includes(str, 'ese');      // false
 <a name="API_every"></a>
 <br />
 *************************************************
-###_.every(collection, predicate)
+### _.every(collection, predicate)
 Checks if every value in the collection pass the `predicate` test.  
 
 **Arguments:**
@@ -717,7 +720,7 @@ _.every(arr, _.isNumber);   // true
 <a name="API_keys"></a>
 <br />
 *************************************************
-###_.keys(object)  
+### _.keys(object)  
 Creates an array contains all own enumerable property names of a given `object`. This method is based on [Object.keys](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/keys).  
 
 **Arguments:**
@@ -748,7 +751,7 @@ _.keys([ 1, 2, 3, 4, 5 ]);
 <a name="API_values"></a>
 <br />
 *************************************************
-###_.values(object)  
+### _.values(object)  
 Creates an array contains all own enumerable property values of a given `object`.  
 
 **Arguments:**
@@ -782,7 +785,7 @@ _.values('hey');
 <a name="API_size"></a>
 <br />
 *************************************************
-###_.size(collection)
+### _.size(collection)
 Obtains size of the `collection`.  
 
 **Arguments:**
@@ -808,7 +811,7 @@ _.size(str);   // 7
 <a name="API_assign"></a>
 <br />
 *************************************************
-###_.assign(object[, sources1[, sources2[, ...[, sourcesN]]]])  
+### _.assign(object[, sources1[, sources2[, ...[, sourcesN]]]])  
 Copy the values of all enumerable own properties from one or more source objects to a destination object. It will return the destination object. Source objects in the arguments are applied from left to right. This method is based on [Object.assign](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign).  
 
 **Arguments:**
@@ -843,7 +846,7 @@ result = _.assign({ a: 0 }, new A(), new B());
 <a name="API_merge"></a>
 <br />
 *************************************************
-###_.merge(object[, sources1[, sources2[, ...[, sourcesN]]]])
+### _.merge(object[, sources1[, sources2[, ...[, sourcesN]]]])
 Merges all source objects into the destination object.  
 
 **Arguments:**
@@ -872,7 +875,7 @@ _.merge(originObj, sourceObj1);
 <a name="API_omit"></a>
 <br />
 *************************************************
-###_.omit(object, props)
+### _.omit(object, props)
 Create an object with properties that are not omitted in `object`.  
 
 **Arguments:**
@@ -900,7 +903,7 @@ _.omit(object, ['y', 'z']); // { x: 0 }
 <a name="API_pick"></a>
 <br />
 *************************************************
-###_.pick(object, props)
+### _.pick(object, props)
 Create an object with properties that are picked from the `object`.  
 
 **Arguments:**
@@ -928,7 +931,7 @@ _.pick(object, [ 'y', 'z' ]);   // { y: '1', z: 2 }
 <a name="API_get"></a>
 <br />
 *************************************************
-###_.get(object, path[, defaultValue])  
+### _.get(object, path[, defaultValue])  
 Gets the value at the specified `path` from an `object`.  
 
 **Arguments:**
@@ -958,7 +961,7 @@ _.get(object, 'x.y.z', 'foo');          // returns default value 'foo' when targ
 <a name="API_set"></a>
 <br />
 *************************************************
-###_.set(object, path, value)
+### _.set(object, path, value)
 Set property to the new `value` at the given `path`.  
 
 **Arguments:**
@@ -991,7 +994,7 @@ _.set(object, 'x.y[0].z'), 'hello');
 <a name="API_unset"></a>
 <br />
 *************************************************
-###_.unset(object, path)
+### _.unset(object, path)
 Delete property from the `object` at the given `path`.  
 
 **Arguments:**
@@ -1024,7 +1027,7 @@ console.log(object);
 <a name="API_find"></a>
 <br />
 *************************************************
-###_.find(collection, predicate)
+### _.find(collection, predicate)
 Iterates over elements in `collection`. This method returns the first element of `predicate` returns truthy for.  
 
 **Arguments:**
@@ -1059,7 +1062,7 @@ console.log(result);    // { 'user': 'robb', 'age': 25, 'active': false }
 <a name="API_filter"></a>
 <br />
 *************************************************
-###_.filter(collection, predicate)
+### _.filter(collection, predicate)
 Iterates over elements in `collection`. The method returns an array which contains all elements of `predicate` returns truthy for.  
 
 **Arguments:**
@@ -1098,8 +1101,8 @@ console.log(result);
 <a name="API_forOwn"></a>
 <br />
 *************************************************
-###_.forOwn(object, iteratee)  
-Interates all own enumerable properties of the `object`, and invokes `iteratee` with each property. Iteratee function may exit iteration early by explicitly returning false.  
+### _.forOwn(object, iteratee)  
+Iterates all own enumerable properties of the `object`, and invokes `iteratee` with each property. Iteratee function may exit iteration early by explicitly returning false.  
 
 **Arguments:**
 
@@ -1418,7 +1421,7 @@ _.dropRight(array, 6);   // []
 <a name="API_forEach"></a>
 <br />
 *************************************************
-###_.forEach(collection, iteratee)
+### _.forEach(collection, iteratee)
 Iterates over each element of collection, and invokes `iteratee` with each element. Iteratee function may exit iteration early by explicitly returning false.  
 
 **Arguments:**
