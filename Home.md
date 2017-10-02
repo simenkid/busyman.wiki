@@ -1744,7 +1744,7 @@ Creates a deep clone of the value.
 ```js
 var objects = [ { x: 1 }, { y: 2 } ];
 
-var deep = _.clone(objects);
+var deep = _.cloneDeep(objects);
 
 console.log(deep[0] === objects[0]); // false
 ```
