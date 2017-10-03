@@ -1129,7 +1129,7 @@ function Foo() {
 
 Foo.prototype.z = 2;
 
-_.forOwn(new Foo, function(value, key) {
+_.forOwn(new Foo, function(val, key) {
     keys.push(key);
     vals.push(val);
 });
@@ -1273,8 +1273,8 @@ Converts all elements in array into a string separated by `separator`. This meth
 **Examples:** 
 
 ```js
-_.join([ 'a', 'b', 'c' ]));       // 'a,b,c'
-_.join([ 'a', 'b', 'c' ], '-'));  // 'a-b-c'
+_.join([ 'a', 'b', 'c' ]);       // 'a,b,c'
+_.join([ 'a', 'b', 'c' ], '-');  // 'a-b-c'
 ```
 
 <a name="API_slice"></a>
@@ -1451,7 +1451,7 @@ _.forEach(obj, function (val, key) {
     keys1.push(key);
 });
 
-console.log(vals1); // [ 0, 1, 'x', 'x' ]
+console.log(vals1); // [ 0, 1, 'x', '2' ]
 console.log(keys1); // [ 'a', 'b', 'c', 'd' ]
 
 _.forEach(arr, function (val, key) {
@@ -1460,7 +1460,7 @@ _.forEach(arr, function (val, key) {
 });
 
 console.log(vals2); // [ 'x', 'y', 3, '0' ]
-console.log(keys2); // [ '0', '1', '2', '3' ]
+console.log(keys2); // [ 0, 1, 2, 3 ]
 ```
 
 <a name="API_map"></a>
